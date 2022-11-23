@@ -1,1 +1,1 @@
-![sherlock-logo](https://user-images.githubusercontent.com/118754162/203533168-312b4a3e-ddf9-411a-96c9-4d2c19261922.png)
+![sherlock-logo](https://user-images.githubusercontent.com/118754162/203534733-67d9d3a6-78b7-49df-8838-3a69f1d1b1b3.png)
